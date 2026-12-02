@@ -1,7 +1,7 @@
 # AlgoLab – Data Structures and Algorithm Visualizer
 
-**DCOMP320 – Data Structures and Algorithms · Group Final Project (30%)**
-Limkokwing University of Creative Technology, Sierra Leone · Examiner: Amandus Benjamin Coker
+**DCOMP320 – Data Structures and Algorithms · GroupE Final Project (30%)**
+Limkokwing University of Creative Technology, Sierra Leone · Examiner: Mrs Hawa Kallon
 
 AlgoLab is an interactive desktop application that runs the algorithms from the assignment, draws what they
 do step by step, and explains the logic and source code so that every group member can present
@@ -35,9 +35,8 @@ Works offline. No third-party packages are required.
 ## How to run
 ```
 python main.py
-```
-(Use `python3 main.py` on macOS/Linux.) To open a page directly: `python main.py --page hanoi`
-(pages: dashboard, hanoi, tree, huffman, dijkstra, prim, about).
+``
+.
 
 Every algorithm can also run without the GUI:
 ```
@@ -91,14 +90,13 @@ See `docs/screenshots/` (dashboard, Hanoi, four traversals, Huffman, Dijkstra, P
 - `docs/AlgoLab_Report_DCOMP320.docx` – hard-copy report (Tahoma 10, 1.15 spacing, justified).
 
 ## Contributors
-Add your group's names in `project_info.py` (`GROUP_MEMBERS`) and list them here:
+Group Members:
 
 | Name | Student ID | Module presented |
 |---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Joshua A Barrie|905005431 | Data Structures|
+|Emmanuel Koroma |905004761 |Data Structures |
+| Bobson H.A.J Sesay| 905005564|Data Structures |
+|Abubakarr Sahid Conteh | 905004666| Data Structures|
+| Ibrahim M Kamara| 905005563|Data Structures |
 
-> Remember to add the lecturer (Amandus Benjamin Coker) as a collaborator on the GitHub repository.
